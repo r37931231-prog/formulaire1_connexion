@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CONNEXION UCAD</title>
+    <style>
+       
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        section {
+            width: 50%;
+            border: 1px solid lightgrey;
+            margin-left: 25%;
+            border-radius: 4px;
+            background-color: white;
+        }
+
+        h4 {
+            text-align: center;
+            padding: 15px;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        #infos {
+            padding: 15px;
+            background-color: rgb(82, 179, 218);
+            color: rgb(64, 64, 243);
+            margin: 15px;
+            border-radius: 5px;
+        }
+
+        form {
+            padding: 30px;
+        }
+
+        .Container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .input-container {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            border: 1px solid #d1d1d1;
+            border-radius: 4px;
+        }
+
+        .input-icon {
+            background-color: #e8e8e8;
+            padding: 15px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-right: 1px solid #d1d1d1;
+        }
+
+        .input-icon svg {
+            width: 18px;
+            height: 18px;
+            fill: #666;
+        }
+
+        .input-container input {
+            flex: 1;
+            border: none;
+            padding: 15px 18px;
+            font-size: 16px;
+            color: #333;
+            outline: none;
+            width: auto;
+            margin: 0;
+        }
+
+        .input-container input::placeholder {
+            color: #999;
+        }
+
+
+        .btn {
+            text-align: right;
+            margin-top: 20px;
+        }
+
+        .btn button {
+            background-color: blue;
+            color: white;
+            border: 1px solid aquamarine;
+            border-radius: 10px;
+            padding: 12px 30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn button:hover {
+            opacity: 0.9;
+        }
+
+        .liens {
+            background: #f4f4f4;
+            padding: 15px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .liens button {
+            border-radius: 10px;
+            color: white;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .mp {
+            background-color: rgb(233, 200, 12);
+            border: 1px solid aquamarine;
+        }
+
+        .verif {
+            background-color: blue;
+            border: 1px solid aquamarine;
+        }
+
+        .liens a {
+            background-color: green;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <section>
+        <h4>Espace Etudiant</h4>
+
+        <div id="infos">
+            Veuillez renseigner le nom d'utilisateur et le mot de passe
+        </div>
+        
+        <form>
+            <div class="Container">
+                <div class="input-container">
+                    <div class="input-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                    <input type="text" placeholder="Nom d'utilisateur">
+                </div>
+
+                <div class="input-container">
+                    <div class="input-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm9 14H6V10h12v10zm-6-3c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/>
+                        </svg>
+                    </div>
+                    <input type="password" placeholder="Mot de passe">
+                </div>
+            </div>
+
+            <div class="btn">
+                <button type="button">Se connecter</button> 
+            </div>
+        </form>
+
+        <div class="liens">
+            <button class="mp">Mot de passe oublié?</button>
+            <button class="verif">Vérifier autorisation?</button>
+            <a href="compte.html">Créer un compte</a>
+        </div>
+    </section>
+</body>
+</html>

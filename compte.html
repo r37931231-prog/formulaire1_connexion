@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width= device-width, initial scale=1.0"/>
+        <title>COMPTE</title>
+        <style>
+            section{
+                width: 40%;
+                border: 1px solid;
+                margin-left: 25%;
+                border-radius: 20px;
+            }
+            h4{
+                 text-align: center;
+                padding:3px;
+                background-color: lightgray;
+            }
+            .p{
+                color: red;
+            }
+            .n{
+                color: red;
+            }
+            input{
+                 width: 90%;
+                margin: 20px;
+                padding: 5px;
+                background-color:#c64f7539 ;
+            }
+            label{
+                background-color: rgba(255, 105, 180, 0.474);
+            }
+            .btn{
+                margin: 10px 10px 10px 5px;
+                border-color: aquamarine;
+            }
+            button{
+                border-radius: 10px;
+                color: white;
+                padding: 12px;
+            }
+            .btn button{
+                background-color: blue;
+                color: white;
+                border-color:rgb (152,190,247);
+            }
+            .cadre{
+                margin: 5px;
+                border-radius: 5px;
+                border: 2px dotted;
+            }
+            .commun{
+                background: #c64f7539;
+                padding: 15px;
+            }
+            .v{
+                margin: 10px;
+                background-color: green;
+                padding: 12px;
+            }
+            .A{
+                margin: 10px;
+                background-color: brown;
+                padding: 12px;
+            }
+            body{
+                background-color: #f4f4f4f8;
+            }
+            .input-container input::placeholder{
+                color: darkgrey;
+            }
+
+        </style>
+    </head>
+        <body>
+            <section>
+                <H4>Création de votre compte d'accés</H4>
+                <div class="p">
+                    <ul>
+                        <li>Tous les champs sont obligatoires</li>
+                    </ul>
+                </div>
+                <div class="n">
+                    <ul>
+                        <li>Le mot de passe doit contenir 8 caracteres minimum avec un mélange de chiffres et de lettres.</li>
+                    </ul>
+                </div>
+                <form>
+                    <div class="input-container">
+                    <fieldset class="cadre">
+                    
+                        <label for="Type d'identifiant" class="titre">Type d'identifiant:</label>
+                        
+                    
+                    <div>
+                        <select>
+                            <option disabled>...Sélectionner le type d'identifiant...</option>
+                            <option>Id</option>
+                            <option>Code</option>
+                            <option>Numero</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="Votre identifiant" class="titre">Votre identifiant:</label>
+                        <input type="text" name="Votre identifiant" id="Votre identifiant" placeholder="votre identifiant"/>
+                    </div>
+
+                    <div>
+                        <label for="Nom" class="titre">Nom:</label>
+                        <input type="text" name="Nom" id="Nom" placeholder="Nom de famille"/>
+                    </div>
+
+                    <div>
+                        <label for="Prénoms" class="titre">Prénoms:</label>
+                        <input type="text" name="Prénom" id="Prénoms" placeholder="Prénoms"/>
+                    </div>
+
+                    <div>
+                        <label for="password" class="titre">Mot de passe:</label>
+                        <input type="text" name="password" id="password" placeholder="Créer un mot de passe pour la connexion"/>
+                    </div>
+
+                    <div>
+                        <label for="Confirmation password" class="titre">Confirmation du mot de passe:</label>
+                        <input type="text" name="Confirmation password" id="confirmation du mot de passe" placeholder="Confirmer votre mot de passe"/>
+                    </div>
+
+                    <div>
+                        <label for="E-mail personnel" class="titre">E-mail personnel:</label>
+                        <input type="text" name="E-mail personnel" id="E-mail personnel" placeholder="E-mail personnel"/>
+                    </div>
+
+                    <div class="btn">
+                        <button>RÉGÉNÉRER</button>
+                    </div>
+                    </fieldset>
+                    </div>
+                    <div class="commun" >
+                        <button class="V">VALIDER</button>
+                        <button class="A">ANNULER</button>
+                    </div>
+
+                </form>
+            </section>
+        </body>
+</html>
